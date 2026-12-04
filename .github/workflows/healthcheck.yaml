@@ -4,7 +4,12 @@ jobs:
  healthcheck:
   runs-on: ubuntu-latest
   steps:
-    - name: Healthcheckscript
-      run: ./system_check.sh
+    - uses: actions/checkout@v4
+    
+    - name: run system check script
+      run: |
+       chmod +x ./system_check.sh
+       ./system_check.sh
+   
    
     
