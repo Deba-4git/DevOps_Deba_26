@@ -1,0 +1,10 @@
+name: healthcheckworkflow
+on: workflow_dispatch
+jobs:
+ healthcheck:
+  runs-on: ubuntu-latest
+  steps:
+    - name: Healthcheckscript
+      run: ./health_check.sh
+   
+    
