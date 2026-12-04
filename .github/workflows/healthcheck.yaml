@@ -5,6 +5,6 @@ jobs:
   runs-on: ubuntu-latest
   steps:
     - name: Healthcheckscript
-      run: ./health_check.sh
+      run: ./system_check.sh
    
     
